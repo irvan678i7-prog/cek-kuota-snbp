@@ -3324,6 +3324,123 @@
     {
       "tahun": 2026,
       "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "ADMINISTRASI BISNIS",
+      "kode_prodi": "24312016",
+      "jenjang": "D4",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "ADMINISTRASI BISNIS",
+      "kode_prodi": "24313026",
+      "jenjang": "D3",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "AKUNTANSI",
+      "kode_prodi": "24312015",
+      "jenjang": "D4",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "AKUNTANSI",
+      "kode_prodi": "24313028",
+      "jenjang": "D3",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "AKUNTANSI MANAGEMEN PEMERINTAHAN",
+      "kode_prodi": "24312014",
+      "jenjang": "D4",
+      "daya_tampung": 16,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "ANALIS KIMIA",
+      "kode_prodi": "24313029",
+      "jenjang": "D3",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "BAHASA INGGRIS",
+      "kode_prodi": "24313031",
+      "jenjang": "D3",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "DESTINASI PARIWISATA",
+      "kode_prodi": "24312037",
+      "jenjang": "D4",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "KEUANGAN DAN PERBANKAN",
+      "kode_prodi": "24313024",
+      "jenjang": "D3",
+      "daya_tampung": 16,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "KEUANGAN SYARIAH",
+      "kode_prodi": "24312013",
+      "jenjang": "D4",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "MANAJEMEN ASET",
+      "kode_prodi": "24312017",
+      "jenjang": "D4",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "MANAJEMEN PEMASARAN",
+      "kode_prodi": "24312018",
+      "jenjang": "D4",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "MANAJEMEN PEMASARAN",
+      "kode_prodi": "24313021",
+      "jenjang": "D3",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
       "prodi": "MANAJEMEN TEKNOLOGI REKAYASA",
       "kode_prodi": "24322014",
       "jenjang": "D4",
@@ -3342,6 +3459,15 @@
     {
       "tahun": 2026,
       "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "PROSES MANUFAKTUR",
+      "kode_prodi": "24312004",
+      "jenjang": "D4",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
       "prodi": "REKAYASA PERANCANGAN MEKANIK",
       "kode_prodi": "24322005",
       "jenjang": "D4",
@@ -3351,10 +3477,208 @@
     {
       "tahun": 2026,
       "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK AERONAUTIKA",
+      "kode_prodi": "24313023",
+      "jenjang": "D3",
+      "daya_tampung": 15,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK ELEKTRONIKA",
+      "kode_prodi": "24312008",
+      "jenjang": "D4",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK ELEKTRONIKA",
+      "kode_prodi": "24313035",
+      "jenjang": "D3",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK INFORMATIKA",
+      "kode_prodi": "24312011",
+      "jenjang": "D4",
+      "daya_tampung": 26,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK INFORMATIKA",
+      "kode_prodi": "24313025",
+      "jenjang": "D3",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK KIMIA",
+      "kode_prodi": "24313033",
+      "jenjang": "D3",
+      "daya_tampung": 26,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK KIMIA PRODUKSI BERSIH",
+      "kode_prodi": "24312010",
+      "jenjang": "D4",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK KONSERVASI ENERGI",
+      "kode_prodi": "24312007",
+      "jenjang": "D4",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK KONSTRUKSI GEDUNG",
+      "kode_prodi": "24313022",
+      "jenjang": "D3",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK KONSTRUKSI SIPIL",
+      "kode_prodi": "24313020",
+      "jenjang": "D3",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK KONVERSI ENERGI",
+      "kode_prodi": "24313030",
+      "jenjang": "D3",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK LISTRIK",
+      "kode_prodi": "24313036",
+      "jenjang": "D3",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK MESIN",
+      "kode_prodi": "24313027",
+      "jenjang": "D3",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK OTOMASI INDUSTRI",
+      "kode_prodi": "24312009",
+      "jenjang": "D4",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK PENDINGIN DAN TATA UDARA",
+      "kode_prodi": "24312005",
+      "jenjang": "D4",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK PENDINGIN DAN TATA UDARA",
+      "kode_prodi": "24313019",
+      "jenjang": "D3",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK PERANCANGAN DAN KONSTRUKSI MESIN",
+      "kode_prodi": "24312003",
+      "jenjang": "D4",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK PERANCANGAN JALAN DAN JEMBATAN",
+      "kode_prodi": "24312001",
+      "jenjang": "D4",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK PERAWATAN DAN PERBAIKAN GEDUNG",
+      "kode_prodi": "24312002",
+      "jenjang": "D4",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK TELEKOMUNIKASI",
+      "kode_prodi": "24313034",
+      "jenjang": "D3",
+      "daya_tampung": 13,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNIK TELEKOMUNIKASI NIRKABEL",
+      "kode_prodi": "24312012",
+      "jenjang": "D4",
+      "daya_tampung": 20,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
       "prodi": "TEKNOLOGI MANUFAKTUR",
       "kode_prodi": "24323008",
       "jenjang": "D3",
       "daya_tampung": 16,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "TEKNOLOGI PEMBANGKIT TENAGA LISTRIK",
+      "kode_prodi": "24312006",
+      "jenjang": "D4",
+      "daya_tampung": 20,
       "peminat": null
     },
     {
@@ -3445,6 +3769,15 @@
       "kode_prodi": "24322016",
       "jenjang": "D4",
       "daya_tampung": 7,
+      "peminat": null
+    },
+    {
+      "tahun": 2026,
+      "ptn": "POLITEKNIK MANUFAKTUR BANDUNG",
+      "prodi": "USAHA PERJALANAN WISATA",
+      "kode_prodi": "24313032",
+      "jenjang": "D3",
+      "daya_tampung": 13,
       "peminat": null
     },
     {
@@ -45470,7 +45803,7 @@
     }
   ],
   "source": "https://www.snpmb.id/snbp/daya-tampung-snbp",
-  "updated_at": "2026-11-23T12:37:01.579758+00:00",
+  "updated_at": "2026-11-30T13:34:32.983837+00:00",
   "collection_method": "Automated browser reading official public SNPMB programme table",
   "scrape_summary": {
     "ptn_scanned": 146,
